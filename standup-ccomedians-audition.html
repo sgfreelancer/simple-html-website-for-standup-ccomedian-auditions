@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stand-Up Comedian Auditions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    color:#ddd;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+}
+
+.hero p{
+    margin:20px auto;
+    max-width:700px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff9800;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#111;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+form{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#111;
+    color:#fff;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#ff9800;
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Stand-Up Comedian Auditions</h1>
+    <p>Show Your Humor. Win Hearts. Become the Next Comedy Star!</p>
+</header>
+
+<section class="hero">
+    <h2>Ready to Make People Laugh?</h2>
+    <p>
+        We're searching for talented stand-up comedians with original material,
+        great stage presence, and unforgettable punchlines.
+        Apply today and perform in front of our judging panel.
+    </p>
+
+    <a href="#apply" class="btn">Apply Now</a>
+</section>
+
+<section>
+
+<h2>Why Audition?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎤 Live Performances</h3>
+<p>Perform your best comedy set before experienced judges and a live audience.</p>
+</div>
+
+<div class="card">
+<h3>😂 Showcase Talent</h3>
+<p>Present your original jokes, storytelling skills, and comic timing.</p>
+</div>
+
+<div class="card">
+<h3>🏆 Win Opportunities</h3>
+<p>Selected comedians may receive paid gigs, TV appearances, and comedy tours.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Audition Requirements</h2>
+
+<ul style="margin-left:20px;">
+<li>Minimum age: 18 years</li>
+<li>5–10 minutes of original stand-up material</li>
+<li>Clean or family-friendly comedy preferred</li>
+<li>Good stage confidence and audience engagement</li>
+<li>Bring valid identification on audition day</li>
+</ul>
+
+</section>
+
+<section id="apply">
+
+<h2>Audition Registration</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="City">
+
+<textarea rows="5" placeholder="Tell us about your comedy style and experience..."></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</section>
+
+<footer>
+&copy; 2026 Stand-Up Comedian Auditions | Make the World Laugh 🎭
+</footer>
+
+</body>
+</html>
